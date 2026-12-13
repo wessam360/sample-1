@@ -1,2 +1,2 @@
-print("hello")
+StopIteration("eegr")
 
